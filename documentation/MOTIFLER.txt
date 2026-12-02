@@ -1,0 +1,36 @@
+İLMEK YENİ YIL — MOTİFLER / MOTIFS
+
+Yazarak: iki nokta arasına adını yaz, motif çıkar (ör. :cam: :nar: :kar:).
+Bant karoları: başına b ekle (ör. :bcam:), yan yana yaz, kesintisiz bordür olur. Düz bant: :bant:
+Type a name between two colons (e.g. :cam:); add b for a seamless border tile (:bcam:); :bant: is a plain border.
+Kopyala-yapıştır için karakterler de aşağıda. / The characters below can also be copied and pasted.
+
+:cam:		U+E000
+:bcam:		U+E100
+:kar:		U+E001
+:bkar:		U+E101
+:nar:		U+E002
+:bnar:		U+E102
+:hediye:		U+E003
+:bhediye:		U+E103
+:can:		U+E004
+:bcan:		U+E104
+:kardan:		U+E005
+:bkardan:		U+E105
+:saat:		U+E006
+:bsaat:		U+E106
+:mum:		U+E007
+:bmum:		U+E107
+:yildiz:		U+E008
+:byildiz:		U+E108
+:kozalak:		U+E009
+:bkozalak:		U+E109
+:sekizyildiz:		U+E00A
+:bsekizyildiz:		U+E10A
+:baklava:		U+E00B
+:bbaklava:		U+E10B
+:koc:		U+E00C
+:bkoc:		U+E10C
+:kurtizi:		U+E00D
+:bkurtizi:		U+E10D
+:bant:		U+E1FF

@@ -1,0 +1,5 @@
+sources:
+  - ufo/IlmekYeniYilKanavice-Regular.ufo
+  - ufo/IlmekYeniYilOrgu-Regular.ufo
+buildVariable: false
+buildOTF: false
